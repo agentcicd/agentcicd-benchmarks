@@ -19,9 +19,8 @@ This repository contains runnable AgentCICD benchmark projects. Each benchmark i
   fixtures/
 ```
 
-Run a benchmark from source with AgentCICD:
+Run a benchmark with AgentCICD:
 
 ```bash
-agentcicd run <benchmark> --watch
-agentcicd ui serve <benchmark>
+agentcicd run <benchmark> --open
 ```

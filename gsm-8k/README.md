@@ -25,7 +25,7 @@ Set `target_model` in `inputs.yaml` to the provider/model you want to evaluate. 
 For source runs, export the environment variable referenced by `secrets.yaml`:
 
 ```bash
-export OPENAI_API_KEY="..."
+export OPENAI_KEY="..."
 ```
 
 Keep the `target_model` and `model_secret` values aligned with `secrets.yaml`. The checked-in `secrets.yaml` documents the required secret shape without storing real credentials.
@@ -35,8 +35,9 @@ Use `sample_size` for smoke runs before running the full test split.
 ## Run
 
 ```bash
-agentcicd run gsm-8k --watch
-agentcicd ui serve gsm-8k
+OPENAI_KEY="..." \
+PYTHONPATH=/Users/ankursarda/Repo/agentcicd/src \
+/Users/ankursarda/Repo/agentcicd/.venv/bin/python -m agentcicd run /Users/ankursarda/Repo/agentcicd-benchmarks/gsm-8k --open
 ```
 
 ## Published Results
