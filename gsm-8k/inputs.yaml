@@ -1,0 +1,7 @@
+target_model: openai/gpt-4.1-mini
+model_secret: secret.openai
+gsm8k_source: https://huggingface.co/datasets/openai/gsm8k/resolve/main/main/test-00000-of-00001.parquet
+sample_size: 5
+request_timeout_seconds: 120
+temperature: 0
+max_tokens: 512

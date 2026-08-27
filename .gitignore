@@ -1,0 +1,5 @@
+.agentcicd/
+.env
+__pycache__/
+*.py[cod]
+secret.properties
